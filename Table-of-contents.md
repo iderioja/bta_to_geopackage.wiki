@@ -6,7 +6,7 @@
 
 [[Wiki Style Guide]] (coming soon)
 
-**Processes desing**
+**Processes design**
    * [[Basic processing]]
    * [[Processing with constraints]]
       * [[Creating constrains]]
