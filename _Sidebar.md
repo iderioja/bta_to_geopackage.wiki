@@ -1,6 +1,6 @@
 #Índice
 
-Guía de estilo de la wiki
+Guía de estilo de la wiki (...)
 
 **Diseño de procesos**
    * [[Procesamiento básico|Procesamiento basico]]
