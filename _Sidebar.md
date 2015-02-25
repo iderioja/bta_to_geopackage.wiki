@@ -5,16 +5,16 @@ Guía de estilo de la wiki
 **Diseño de procesos**
    * [[Procesamiento básico|Procesamiento basico]]
    * [[Procesamiento con restricciones]]
-      * paso 1
-      * paso 2
-      * Paso 3
-
-[[Página de inicio|Home]]
+   * [[Creación de restricciones|Creacion de restricciones]]
+   * [[Rellenado de restricciones|Rellenado de restricciones]]
+   * [[Definición de triggers|Definicion de triggers]]
 
 **Processes desing**
    * Basic processing
    * Processing with constraints
-      * Phase 1
-      * Phase 2
-      * Phase 3
+      * [[Creating constrains]]
+      * [[Filling constraints]]
+      * [[Triggers definitions]]
+
+[[Página de inicio|Home]]
 
