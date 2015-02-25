@@ -9,7 +9,7 @@
 **Process design**
    * [[Basic processing]]
    * [[Processing with constraints]]
-      * [[Creating constrains]]
+      * [[Creating constraints]]
       * [[Filling constraints]]
-      * [[Triggers definitions]]
+      * [[Triggers definition]]
 
