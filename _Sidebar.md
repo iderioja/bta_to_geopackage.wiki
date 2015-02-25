@@ -9,7 +9,7 @@ Guía de estilo de la wiki
    * [[Rellenado de restricciones|Rellenado de restricciones]]
    * [[Definición de triggers|Definicion de triggers]]
 
-**Processes design**
+**Process design**
    * [[Basic processing]]
    * [[Processing with constraints]]
       * [[Creating constrains]]
