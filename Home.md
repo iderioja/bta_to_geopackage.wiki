@@ -8,7 +8,7 @@ Guía de estilo de la wiki (en preparación)
 
 **Diseño de procesos**
    * [[Procesamiento básico|Procesamiento basico]]
-   * [[Definición de constraints|Definicion de constraints]]
-      * paso 1
-      * paso 2
-      * Paso 3
+   * [[Procesamiento con restricciones]]
+   * [[Creación de restricciones|Creacion de restricciones]]
+   * [[Rellenado de restricciones|Rellenado de restricciones]]
+   * [[Definición de triggers|Definicion de triggers]]
