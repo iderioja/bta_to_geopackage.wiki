@@ -5,6 +5,6 @@ Specifically it has been established the whole set of constraints that limit the
 The process is done in several steps:
 
    * [[Basic processing]]
-   * [[Creating constrains]]
+   * [[Creating constraints]]
    * [[Filling constraints]]
    * [[Triggers definitions]]
