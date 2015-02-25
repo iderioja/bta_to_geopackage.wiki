@@ -4,7 +4,7 @@ Guía de estilo de la wiki
 
 **Diseño de procesos**
    * [[Procesamiento básico|Procesamiento basico]]
-   * [[Definición de constraints|Definicion de constraints]]
+   * [[Procesamiento con restricciones]]
       * paso 1
       * paso 2
       * Paso 3
@@ -13,7 +13,7 @@ Guía de estilo de la wiki
 
 **Processes desing**
    * Basic processing
-   * Definition of constraints
+   * Processing with constraints
       * Phase 1
       * Phase 2
       * Phase 3
