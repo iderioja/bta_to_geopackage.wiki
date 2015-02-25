@@ -16,5 +16,5 @@ Guía de estilo de la wiki
       * [[Filling constraints]]
       * [[Triggers definition]]
 
-[[Página de inicio|Home]]
+[[Página de inicio/Home page|Home]]
 
