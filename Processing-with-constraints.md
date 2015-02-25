@@ -7,4 +7,4 @@ The process is done in several steps:
    * [[Basic processing]]
    * [[Creating constraints]]
    * [[Filling constraints]]
-   * [[Triggers definitions]]
+   * [[Triggers definition]]
