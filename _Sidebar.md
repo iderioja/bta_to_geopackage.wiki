@@ -14,7 +14,7 @@ Guía de estilo de la wiki
    * [[Processing with constraints]]
       * [[Creating constrains]]
       * [[Filling constraints]]
-      * [[Triggers definitions]]
+      * [[Triggers definition]]
 
 [[Página de inicio|Home]]
 
